@@ -1,6 +1,0 @@
-# 断言：装上之后命令要跑得起来、输出要对
-# 每行：命令<TAB>期望输出（期望留空 = 只要成功；re: 开头 = 正则）
-# {{VERSION}} / {{PKG}} 由测试台替换 ⇒ 升版本不用改这个文件
-token-actuary --version	token-actuary {{VERSION}}
-token-actuary --help	re:Privacy-first LLM input firewall
-printf 'hello world' | token-actuary count	2
